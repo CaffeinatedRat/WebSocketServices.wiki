@@ -10,7 +10,7 @@ These are the properties that are available from this service.
 * Player's operator status
 
 # API
-You can query the plug-ins service by invoking the service name **who**.
+You can query the who service by invoking the service name **who**.
 
 ### Example
 The following is an example of how to invoke the service.
