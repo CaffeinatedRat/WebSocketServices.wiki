@@ -15,7 +15,7 @@ These are the properties that are available from the information service.
 * Allows Flight
 
 # API
-You can query the information service by sending the service name 'info'.
+You can query the information service by invoking the service name **info**.
 
 ### Example
 The following is an example of how to invoke the service.
