@@ -1,7 +1,7 @@
 This service exposes the plug-ins that the server is currently using.
 
 # Details
-These are the properties that are available from the plug-in service.
+These are the properties that are available from this service:
 * Plug-in name
 * Description
 * Author
