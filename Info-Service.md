@@ -5,6 +5,7 @@ These are the properties that are available from this service:
 * Server Name
 * Minecraft Version
 * Bukkit Version
+* MOTD
 * World Type
 * Game Mode
 * IP Address & Port
