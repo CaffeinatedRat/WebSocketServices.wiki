@@ -1,4 +1,4 @@
-The information service simply provides details about the server.
+The information service simply provides simple details about the server, most of which are pulled directly from your server.properties file.
 
 # Details
 These are the properties that are available from this service:
