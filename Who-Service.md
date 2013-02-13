@@ -1,7 +1,8 @@
 This service exposes the online player information.
 
 # Details
-These are the properties that are available from this service.
+These are the properties that are available from this service:
+
 * Maximum number of players the server can support concurrently
 * Total number of players online.
 * Player's name
