@@ -1,4 +1,4 @@
-This service exposes the ping information.  Normally the websockets protocol allows for a ping command; however, most browsers have not exposed this as a method that can be called by Javascript.  Therefore, this service is created to mimic ping and return server time.
+This service exposes the ping information.  Normally the websockets protocol allows for a ping command; however, most browsers have not exposed this as a method that can be called by Javascript.  Therefore, this service is created to mimic ping and returns the server time as well.
 
 # Details
 These are the properties that are available from this service:
