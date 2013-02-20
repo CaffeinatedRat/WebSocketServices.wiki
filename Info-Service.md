@@ -2,7 +2,7 @@ The information service simply provides simple details about the server, most of
 
 # Details
 These are the properties that are available from this service:
-* Server Type Name
+* Server Type Name (Available only in 1.1.4+)
 * Server Name
 * Minecraft Version
 * Bukkit Version
