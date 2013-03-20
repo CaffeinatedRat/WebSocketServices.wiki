@@ -5,7 +5,7 @@ These are the properties that are available from this service:
 * Total number of offline players.
 * Offline player's name.
 * Offline player's last online time formatted.
-* Offline player's last online time in number of seconds.
+* Offline player's last online time in number of milliseconds.
 * Offline player's operator status.
 * Offline Player's status if he or she has played on the server.
 
