@@ -6,7 +6,7 @@ These are the properties that are available from this service:
 * White-listed player's name.
 * White-listed player's online status.
 * White-listed player's last formatted online time.
-* White-listed player's last online time.
+* White-listed player's last online time in seconds.
 * White-listed player's operator status.
 
 # API
