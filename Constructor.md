@@ -65,7 +65,7 @@ This parameter is a url or a dataurl of the default skin to use in conjunction w
 > * **Default:** Steve's skin.
 
 ### imageSmoothing
-This parameter determines if the interpolation the browser will use when stretching the image to fit the canvas.  If this parameter is true then the browser will use an better quality interpolation beyond nearest-neighbor, else nearest-neighbor is used to preserve the pixel quality of Minecraft.
+This parameter determines what type of interpolation the browser will use when stretching the image to fit the canvas.  If this parameter is true, then the browser will use a better quality interpolation beyond nearest-neighbor, else nearest-neighbor is used to preserve the pixel quality of Minecraft.
 
 > * **Value:** true or false
 > * **Default:** false
