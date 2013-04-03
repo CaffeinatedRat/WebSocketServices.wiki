@@ -1,14 +1,21 @@
 Called during the instantiation of the WebSocketServices object, the constructor is responsible for initializing the object with user defined or default settings.
 
+## Method Signature
+The following is the method signature:
+
+<pre>
+CaffeinatedRat.Minecraft.WebSocketServices(parameters)
+</pre>
+
 ## Parameters
 The following parameters can be supplied to the constructor.  To pass parameters to the constructor, see the example below.
 
-<code>
+<pre>
 wss = new CaffeinatedRat.Minecraft.WebSocketServices({
 	websocketAddress: 'ws://localhost:25564',
 	debug: true
 });
-</code>
+</pre>
 
 ### websocketCheck
 This is an optional parameter that indicates that the library will check for websocket support and throw the exception **CaffeinatedRat.Minecraft.WebSocketServices.NotSupportedException** if the browser does not support it.  If this value is false then websocket check will be left to you.
