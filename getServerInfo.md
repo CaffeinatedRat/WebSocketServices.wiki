@@ -11,7 +11,7 @@ CaffeinatedRat.Minecraft.WebSocketServices.prototype.getServerInfo(parameters)
 The following parameters are available for this method:
 
 ### callback
-This is a callback function that is called when the client-side library has made successful received the server information.
+This is a callback function that is called when the client-side library has successful received the server information.
 
 >  * **Value:** function(infoJsonDataStructure) { }
 >  * **Default:** Do nothing special.
