@@ -41,13 +41,13 @@ This parameter is used to determine the amount of time in milliseconds that the 
 > * **Default:** 15000 (milliseconds)
 
 ### debug
-This parameter will enable logging to the console.  Every service will write information verbose information to the console.  It is suggested that you keep this off unless you need to diagnose a problem.
+This parameter will enable logging to the console.  Every service will write verbose information to the console.  It is suggested that you keep this off unless you need to diagnose a problem.
 
 > * **Value:** true or false
 > * **Default:** false
 
 ### imageServerURL
-This parameter is used to indicate where the library will pull the minecraft skin images.  Use this parameter to specify a custom skin server, such as an image proxy.  Since the current minecraft skin server does not support CORS, you will have to have a custom image proxy in order to use the webgl skinprofile library.
+This parameter is used to indicate where the library will pull the Minecraft skin images.  Use this parameter to specify a custom skin server, such as an image proxy.  Since the current Minecraft skin server does not support CORS, you will have to have a custom image proxy in order to use the webgl skinprofile library.
 
 > * **Value:** 'Your image server here'
 > * **Default:** 'http://s3.amazonaws.com/MinecraftSkins/'
@@ -65,7 +65,7 @@ This parameter is a url or a dataurl of the default skin to use in conjunction w
 > * **Default:** Steve's skin.
 
 ### imageSmoothing
-This parameter determines if the interpolation the browser will use when stretching the image to fit the canvas.  If this parameter is true then the browser will use an better quality interpolation beyond nearest-neighbor, else nearest-neighbor is used to preserve the pixel quality of minecraft.
+This parameter determines if the interpolation the browser will use when stretching the image to fit the canvas.  If this parameter is true then the browser will use an better quality interpolation beyond nearest-neighbor, else nearest-neighbor is used to preserve the pixel quality of Minecraft.
 
 > * **Value:** true or false
 > * **Default:** false
