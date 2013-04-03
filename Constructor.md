@@ -80,7 +80,7 @@ This parameter will determine if a loading image will be shown, while the data i
 This parameter is a url or a dataurl of the loading image to display in conjunction with the **showLoadingImage** parameter.
 
 > * **Value:** 'Your image's url or dataurl here.'
-> * **Default:** ;A loading image'
+> * **Default:** 'A loading image'
 
 ### disableVersionMismatchWarning
 This parameter is used to enable or disable the version mismatch warning.  The version mismatch warning will be thrown if the client-side library is not the same version as the server-side plug-in.
