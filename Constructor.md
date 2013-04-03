@@ -21,7 +21,7 @@ wss = new CaffeinatedRat.Minecraft.WebSocketServices({
 This is an optional parameter that indicates that the library will check for websocket support and throw the exception **CaffeinatedRat.Minecraft.WebSocketServices.NotSupportedException** if the browser does not support it.  If this value is false then websocket check will be left to you.
 
 > * **Value:** true or false
-> * **Default:** false
+> * **Default:** true
 
 ### websocketAddress (required)
 The websocketAddress is a required parameter, without it the library will throw the exception **CaffeinatedRat.Minecraft.WebSocketServices.InvalidAddressException**.  The websocketAddress can be any domain or ip address but must specify the websocket protocol.
