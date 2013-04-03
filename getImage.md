@@ -3,7 +3,9 @@ This method returns the image for the user based on his or her name in minecraft
 ## Method Signature
 The following is the method signature:
 
-> CaffeinatedRat.Minecraft.WebSocketServices.prototype.getImage(key)
+<pre>
+CaffeinatedRat.Minecraft.WebSocketServices.prototype.getImage(key)
+</pre>
 
 ## Parameters
 The following parameters are available for this method:
