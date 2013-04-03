@@ -8,7 +8,7 @@ CaffeinatedRat.Minecraft.WebSocketServices(parameters)
 </pre>
 
 ## Parameters
-The following parameters can be supplied to the constructor.  To pass parameters to the constructor, see the example below.
+The following parameters can be supplied to the constructor.  To pass parameters to the constructor, see the example below.  If you do not specify an optional parameter in the parameter collection, then the default value will be used.
 
 <pre>
 wss = new CaffeinatedRat.Minecraft.WebSocketServices({
