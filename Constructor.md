@@ -34,7 +34,7 @@ This parameter is used to determine the amount of time in milliseconds that the 
 >  * **Value:** 0 - 2147483647
 >  * **Default:** 15000 (milliseconds)
 
-### pingInterval
+### onlineInterval
 This parameter is used to determine the amount of time in milliseconds that the online service will request the online information from the WebSocketServer.
 
 > * **Value:** 0 - 2147483647
