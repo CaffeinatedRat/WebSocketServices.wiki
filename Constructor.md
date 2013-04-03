@@ -1,5 +1,8 @@
 Called during the instantiation of the WebSocketServices object, the constructor is responsible for initializing the object with user defined or default settings.
 
+## Namespace
+CaffeinatedRat.Minecraft.WebSocketServices
+
 ## Parameters
 The following parameters can be supplied to the constructor.  To pass parameters to the constructor, see the example below.
 
