@@ -19,7 +19,7 @@ This is a callback function that is called when the client-side library has succ
 Please refer to the Json data structure documented for the [Info] (https://github.com/CaffeinatedRat/WebSocketServices/wiki/Info-Service#json-response-format) service.
 
 ### Example
-The following is an example of how to use the method and it's callback function.
+The following is an example of how to use the method and its callback function.
 
 <pre>
 function callback(infoJsonDataStructure) {
