@@ -18,8 +18,27 @@ This is a callback function that is called when the client-side library has succ
 
 Please refer to the Json data structure documented for the [Info] (https://github.com/CaffeinatedRat/WebSocketServices/wiki/Info-Service#json-response-format) service.
 
+### Example
+The following is an example of how to use the method and it's callback function.
+
+<pre>
+function callback(infoJsonDataStructure) {
+
+	console.log("ServerName: " + infoJsonDataStructure.serverName);
+	console.log("Version: " + infoJsonDataStructure.version);
+	
+}
+
+//Get the server info.
+wss.getServerInfo({
+
+	callback: callback
+
+});
+</pre>
+
 ## Template Fields
-The template fields feature allows a user to tag almost any HTML element with a class that will automatically be populated by the server information.  If no element is tagged then the client-side library will ignore this field.
+The template fields feature allows a user to tag almost any HTML element with a class that will automatically be populated by the server information.  If no element is tagged then the client-side library will ignore this field.  Template fields do not require knowledge or use of javascript.  Just simply decorate an element with one of the following classes.
 
 * wssMinecraftServerName
 * wssMinecraftServerType
@@ -36,19 +55,22 @@ The template fields feature allows a user to tag almost any HTML element with a 
 * wssMinecraftIPAddress
 * wssMinecraftTime
 
-## Example
-<pre>
-function callback(infoJsonDataStructure) {
+### Example
+The following is an example of how to use the template fields.
 
-	console.log("ServerName: " + infoJsonDataStructure.serverName);
-	console.log("Version: " + infoJsonDataStructure.version);
-	
-}
-
-//Get the server info.
-wss.getServerInfo({
-
-	callback: callback
-
-});
-</pre>
+    <div>
+        <strong>Minecraft Server Name:</strong>
+        <span class="wssMinecraftServerName"></span>
+    </div>
+    <div>
+        <strong>Name:</strong>
+        <span class="wssMinecraftServerType"></span>
+    </div>
+    <div>
+        <strong>Server Address:</strong>
+        <span>minecraft.caffeinatedrat.com</span>
+    </div>
+    <div>
+        <strong>Minecraft Version:</strong>
+        <span class="wssMinecraftVersion"></span>
+    </div>	
