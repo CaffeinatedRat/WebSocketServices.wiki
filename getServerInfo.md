@@ -1,4 +1,4 @@
-This method queries Minecraft WebSocketServer for server information.
+This method queries the Minecraft WebSocketServer for server information.
 
 ## Method Signature
 The following is the method signature:
