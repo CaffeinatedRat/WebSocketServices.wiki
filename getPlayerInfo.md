@@ -39,7 +39,7 @@ function callback(json) {
 			var player = json.Players[i];
 			
 			console.log('Online Time: ' + player.onlineTime);
-			console.log('Last Played: ' + player.lastPlayed);
+			console.log('Name: ' + player.name);
 			console.log('IsOperator: ' + player.isOperator);
 		}
 		
