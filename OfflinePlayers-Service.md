@@ -1,4 +1,4 @@
-This service exposes the offline player information (available only in version 1.1.0).  Note that a player must have logged into the server at least once before he or she will appear as an offline player.
+This service exposes the offline player information (available only in versions 1.1.0 and greater).  Note that a player must have logged into the server at least once before he or she will appear as an offline player.
 
 # Details
 These are the properties that are available from this service:
