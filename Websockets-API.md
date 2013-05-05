@@ -6,3 +6,4 @@ The WebSocketServices plugin exposes what are known as **services** to the clien
 * [Whitelist Service](https://github.com/CaffeinatedRat/WebSocketServices/wiki/Whitelist-Service)
 * [OfflinePlayers Service](https://github.com/CaffeinatedRat/WebSocketServices/wiki/OfflinePlayers-Service)
 * [Who Service](https://github.com/CaffeinatedRat/WebSocketServices/wiki/Who-Service)
+* [Player Service](https://github.com/CaffeinatedRat/WebSocketServices/wiki/Player-Service)
