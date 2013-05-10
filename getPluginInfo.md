@@ -52,8 +52,8 @@ The template fields feature allows a user to tag almost any HTML element with a 
 ### Parent Container Field
 The parent container field is a class that decorates an element that will be a parent container for a collection of items, such as a list of players.  Item fields **MUST** be within a parent container.
 
-* wssPluginList
-* wssMinecraftPluginList (Renamed in Revision 1.2.0-R.6).
+* wssPluginList (Renamed in Revision 1.2.0-R.6 to wssMinecraftPluginList).
+* wssMinecraftPluginList 
 
 ### List Item Template Field
 The list item template field is a class that decorates an element that describes how an item will be displayed to the user.  List item fields are then attached to elements or can stand-alone as content fields, that are populated with the details for a specific item.  For example, the online time of a player.  This template **MUST** be within a parent container.
