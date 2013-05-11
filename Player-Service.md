@@ -98,6 +98,9 @@ var json = jQuery.parseJSON(msg.data);
 
 if(json.Status == "SUCCESSFUL") {
 
+	console.log('health: ' + json.health);
+	console.log('level: ' + json.level);
+	console.log('isSleeping: ' + json.isSleeping);
 
 }
 //END OF if(json.Status == "SUCCESSFUL") {...
