@@ -62,8 +62,8 @@ The parent container field is a class that decorates an element that will be a p
 
 * wssMinecraftPlayerList
 
-### Classes Only Fields
-These are template fields that only work as classes to an element.  Class only fields **MUST** be within a parent container.
+### Class Only Fields
+These are template fields that only work as classes to an element.
 
 * wssMinecraftTotalPlayersOnline
 * wssMinecraftMaxNumberOfPlayers
