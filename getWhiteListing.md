@@ -77,7 +77,7 @@ These are fields that can be used as a class to an element and/or can be used as
 * wssPlayerEnvironment
 * wssPlayerOnlineTime
 
-**Conditional Item Fields**<br/>
+**Conditional List Item Fields**<br/>
 These are item fields that work as conditional elements, where the element will only appear if one or the other condition is met.  This will only work if the element is decorated with these template fields as classes.  These fields **MUST** be contained within a **wssListItemTemplate** container.
 
 * wssPlayerIsOperator
