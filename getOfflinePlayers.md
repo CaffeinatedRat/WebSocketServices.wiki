@@ -50,15 +50,15 @@ wss.getOfflinePlayers({
 ## Template Fields
 The template fields feature allows a user to tag almost any HTML element with a class that will automatically be populated by the server information.  If no element is tagged then the client-side library will ignore this field.  Template fields do not require knowledge or use of javascript, just simply decorate an element with one of the following classes.
 
-### Classes Only Fields
-These are template fields that only work as classes to an element.
-
-* wssTotalOfflinePlayers
-
 ### Parent Container Field
 The parent container field is a class that decorates an element that will be a parent container for a collection of items, such as a list of players.  Item fields **MUST** be within a parent container.
 
 * wssMinecraftOfflineList
+
+### Class Only Fields
+These are template fields that only work as classes to an element.
+
+* wssTotalOfflinePlayers
 
 ### List Item Template Field
 The list item template field is a class that decorates an element that describes how an item will be displayed to the user.  List item fields are then attached to elements or can stand-alone as content fields, that are populated with the details for a specific item.  For example, the online time of a player.  This template **MUST** be within a parent container.
