@@ -66,19 +66,21 @@ These are template fields that only work as classes to an element.
 ### Example
 The following is an example of how to use the template fields.
 
-    <div>
-        <strong>Minecraft Server Name:</strong>
-        <span class="wssMinecraftServerName"></span>
-    </div>
-    <div>
-        <strong>Name:</strong>
-        <span class="wssMinecraftServerType"></span>
-    </div>
-    <div>
-        <strong>Server Address:</strong>
-        <span>minecraft.caffeinatedrat.com</span>
-    </div>
-    <div>
-        <strong>Minecraft Version:</strong>
-        <span class="wssMinecraftVersion"></span>
-    </div>	
+	<div class="wssMinecraftServerInfo">
+		<div>
+			<strong>Minecraft Server Name:</strong>
+			<span class="wssMinecraftServerName"></span>
+		</div>
+		<div>
+			<strong>Name:</strong>
+			<span class="wssMinecraftServerType"></span>
+		</div>
+		<div>
+			<strong>Server Address:</strong>
+			<span>minecraft.caffeinatedrat.com</span>
+		</div>
+		<div>
+			<strong>Minecraft Version:</strong>
+			<span class="wssMinecraftVersion"></span>
+		</div>
+	</div>
