@@ -91,32 +91,34 @@ These are item fields that work as conditional elements, where the element will 
 ### Example
 The following is an example of how to use the template fields.
 
-	<div id="elementOverlay" class="elementOverlay">
-		<div class="statusIcons">
-			<div class="wssHealthContainer">
-				<div class="wssListItemTemplate">
-					<div class="inline" style="vertical-align: top;">
-						<div title="Health: #wssHealth#" class="tiles fullHeartTile wssPlayerFullHeart"></div>
-						<div title="Health: #wssHealth#" class="tiles halfHeartTile wssPlayerHalfHeart"></div>
-						<div title="Health: #wssHealth#" class="tiles emptyHeartTile wssPlayerEmptyHeart"></div>
+	<div id="parentOverlayContainer" class="wssMinecraftSpecificPlayer">
+		<div id="elementOverlay" class="elementOverlay">
+			<div class="statusIcons">
+				<div class="wssHealthContainer">
+					<div class="wssListItemTemplate">
+						<div class="inline" style="vertical-align: top;">
+							<div title="Health: #wssHealth#" class="tiles fullHeartTile wssPlayerFullHeart"></div>
+							<div title="Health: #wssHealth#" class="tiles halfHeartTile wssPlayerHalfHeart"></div>
+							<div title="Health: #wssHealth#" class="tiles emptyHeartTile wssPlayerEmptyHeart"></div>
+						</div>
+					</div>
+				</div>
+				<div class="wssExperienceContainer" style="padding-top:2px">
+					<div class="experienceOverlay experienceBar experienceCenter experienceBackground">
+					</div>
+					<div class="experienceOverlay experienceBar experienceCenter experienceProgress wssExperienceBar" style="width:0%;">
+					</div>
+					<div class="experienceOverlay levelContainer">
+						<strong>
+							<span class="wssLevel"></span>
+						</strong>
 					</div>
 				</div>
 			</div>
-			<div class="wssExperienceContainer" style="padding-top:2px">
-				<div class="experienceOverlay experienceBar experienceCenter experienceBackground">
-				</div>
-				<div class="experienceOverlay experienceBar experienceCenter experienceProgress wssExperienceBar" style="width:0%;">
-				</div>
-				<div class="experienceOverlay levelContainer">
-					<strong>
-						<span class="wssLevel"></span>
-					</strong>
-				</div>
-			</div>
 		</div>
-	</div>
-	<div class="wssPlayerIsDead" style="display:none;">
-		<h2>
-			Is Dead
-		</h2>
+		<div class="wssPlayerIsDead" style="display:none;">
+			<h2>
+				Is Dead
+			</h2>
+		</div>
 	</div>
