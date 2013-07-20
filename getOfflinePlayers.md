@@ -88,13 +88,13 @@ These are item fields that work as conditional elements, where the element will 
 ### Example
 The following is an example of how to use the template fields.
 
-    <div>
-        <strong>Offline Players: </strong>
-        <span id="wssTotalOfflinePlayers"></span>
-    </div>
     <div class="playerContainer scrollContainer">
         <div class="wssMinecraftOfflineList">
-            <ul class="wssListItemTemplate">
+			<div>
+				<strong>Offline Players: </strong>
+				<span id="wssTotalOfflinePlayers"></span>
+			</div>
+			<ul class="wssListItemTemplate">
                 <li>
                     <div class="playerElement">
                         <div class="inline">
