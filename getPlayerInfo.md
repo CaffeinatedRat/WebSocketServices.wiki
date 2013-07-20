@@ -96,14 +96,14 @@ These are item fields that work as conditional elements, where the element will 
 ### Example
 The following is an example of how to use the template fields.
 
-    <div>
-        <strong>Players online: </strong>
-        <span class="wssMinecraftTotalPlayersOnline"></span>
-        out of 
-        <span class="wssMinecraftMaxNumberOfPlayers"></span>
-    </div>
     <div class="playerContainer scrollContainer">
-        <div class="wssMinecraftPlayerList">
+		<div class="wssMinecraftPlayerList">
+			<div>
+				<strong>Players online: </strong>
+				<span class="wssMinecraftTotalPlayersOnline"></span>
+				out of 
+				<span class="wssMinecraftMaxNumberOfPlayers"></span>
+			</div>
             <ul class="wssListItemTemplate">
                 <li>
                     <div class="playerElement">
