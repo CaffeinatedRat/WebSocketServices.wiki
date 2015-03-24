@@ -7,3 +7,4 @@ The WebSocketServices plugin exposes what are known as **services** to the clien
 * [OfflinePlayers Service](https://github.com/CaffeinatedRat/WebSocketServices/wiki/OfflinePlayers-Service) (Available only in versions v1.1.0+)
 * [Who Service](https://github.com/CaffeinatedRat/WebSocketServices/wiki/Who-Service)
 * [Player Service](https://github.com/CaffeinatedRat/WebSocketServices/wiki/Player-Service) (Available only in versions v1.2.0+)
+* [Seed](https://github.com/CaffeinatedRat/WebSocketServices/wiki/Seed) (Available only in versions v2.0.0+)
