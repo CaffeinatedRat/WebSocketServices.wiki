@@ -62,6 +62,7 @@ These are template fields that only work as classes to an element.
 * wssMinecraftPort
 * wssMinecraftIPAddress
 * wssMinecraftTime
+* wssMinecraftSeed
 
 ### Example
 The following is an example of how to use the template fields.
